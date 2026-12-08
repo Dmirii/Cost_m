@@ -1,0 +1,213 @@
+@use 'variables' as *;
+
+// ============ Контакты, форма и подвал ============
+
+.contacts {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.contact-list {
+  display: grid;
+  gap: 22px;
+  margin-top: 36px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+.contact-list__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  background: var(--accent-soft);
+  border-radius: 12px;
+  color: var(--navy-600);
+
+  svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.contact-list__label {
+  margin-bottom: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.contact-list__value {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--navy-900);
+  text-decoration: none;
+}
+
+a.contact-list__value:hover {
+  color: var(--accent-dark);
+}
+
+// ---- Форма ----
+
+.form-card {
+  padding: 34px 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+
+  &__title {
+    font-family: var(--font-head);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--navy-900);
+    margin-bottom: 22px;
+  }
+}
+
+.form__field {
+  margin-bottom: 18px;
+
+  label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--navy-800);
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 13px 16px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font: inherit;
+    font-size: 0.96rem;
+    color: var(--text);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+    &::placeholder {
+      color: #97a6b5;
+    }
+
+    &:focus {
+      outline: none;
+      background: var(--surface);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(217, 162, 74, 0.22);
+    }
+  }
+
+  textarea {
+    min-height: 110px;
+    resize: vertical;
+  }
+}
+
+.form__status {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--navy-600);
+}
+
+.form__note {
+  margin-top: 14px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+// ---- Подвал ----
+
+.footer {
+  padding: 64px 0 28px;
+  background: var(--navy-900);
+  color: rgba(255, 255, 255, 0.72);
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 44px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  &__brand p {
+    max-width: 330px;
+    margin-top: 18px;
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  &__nav,
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    a {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--accent);
+      }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 24px;
+    font-size: 0.85rem;
+
+    a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--accent);
+      }
+    }
+  }
+}
+
+@media (max-width: $bp-md) {
+  .contacts {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: $bp-xs) {
+  .footer__bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
