@@ -1,0 +1,185 @@
+@use 'variables' as *;
+
+// ============ Обо мне и портфолио ============
+
+.about {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about__frame {
+  position: relative;
+  max-width: 440px;
+
+  // Янтарная рамка со смещением вниз-вправо
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 18px -18px -18px 18px;
+    border: 2px solid var(--accent);
+    border-radius: 22px;
+    z-index: 0;
+  }
+
+  img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 28% 20%;
+    border-radius: 22px;
+    box-shadow: var(--shadow-md);
+  }
+}
+
+.about__text {
+  margin-top: 8px;
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--text);
+
+    & + p {
+      margin-top: 14px;
+    }
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+
+  li {
+    padding: 8px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--navy-700);
+  }
+}
+
+// ---- Портфолио ----
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 52px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+
+    .project__image img {
+      transform: scale(1.05);
+    }
+  }
+
+  &__image {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px 24px 26px;
+  }
+
+  &__tag {
+    align-self: flex-start;
+    margin-bottom: 14px;
+    padding: 6px 12px;
+    background: var(--accent-soft);
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-dark);
+  }
+
+  &__title {
+    font-family: var(--font-head);
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--navy-900);
+    margin-bottom: 10px;
+  }
+
+  &__text {
+    font-size: 0.94rem;
+    line-height: 1.6;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  &__result {
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--navy-800);
+
+    span {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  }
+}
+
+@media (max-width: $bp-md) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .about__frame {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: $bp-lg) {
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+}
