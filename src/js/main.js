@@ -92,9 +92,9 @@ if (form) {
     const body = encodeURIComponent(
       `Имя: ${name}\nКонтакт: ${contact}\n\nО проекте:\n${message}`,
     );
-    window.location.href = `mailto:info@cost-m.ru?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:maria.khlopchek@cost-m.ru?subject=${subject}&body=${body}`;
 
     const note = form.querySelector('.form__status');
-    if (note) note.textContent = 'Открываю почтовое приложение… Если письмо не открылось, напишите на info@cost-m.ru.';
+    if (note) note.textContent = 'Открываю почтовое приложение… Если письмо не открылось, напишите на maria.khlopchek@cost-m.ru.';
   });
 }
