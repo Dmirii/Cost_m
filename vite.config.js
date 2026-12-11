@@ -1,4 +1,7 @@
 import { defineConfig } from 'vite';
+import { fileURLToPath, URL } from 'node:url';
+
+const r = (p) => fileURLToPath(new URL(p, import.meta.url));
 
 // Источники лежат в src/, а собранный сайт складывается в корень репозитория:
 // GitHub Pages отдаёт master / (root), поэтому index.html + assets/ должны быть в корне.
@@ -11,6 +14,12 @@ export default defineConfig({
     emptyOutDir: false,
     assetsDir: 'assets',
     sourcemap: false,
+    rollupOptions: {
+      input: {
+        main: r('./src/index.html'),
+        raspisanie: r('./src/raspisanie.html'),
+      },
+    },
   },
   server: {
     host: true,
