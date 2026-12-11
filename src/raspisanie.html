@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Расписание — Евгения и Ульяна</title>
+    <meta name="description" content="Расписание уроков и занятий">
+    <meta name="theme-color" content="#14304A">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  </head>
+  <body>
+    <header class="page-head">
+      <div class="container page-head__inner">
+        <a class="logo" href="/" aria-label="Cost_M — на главную">
+          <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#14304A"/>
+            <rect x="14" y="34" width="8" height="16" rx="2" fill="#D9A24A"/>
+            <rect x="28" y="24" width="8" height="26" rx="2" fill="#FFFFFF"/>
+            <rect x="42" y="14" width="8" height="36" rx="2" fill="#D9A24A"/>
+          </svg>
+          <span class="logo__text">Cost<em>_</em>M</span>
+        </a>
+        <a class="btn btn--ghost btn--sm" href="/">← На сайт</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="schedule-intro">
+        <h1>Расписание занятий</h1>
+        <p>Уроки по обеим девочкам, обеды, ВДА и дополнительные занятия. Выберите вкладку — у каждой свой цвет.</p>
+        <span class="privacy-note">🔒 Частная страница · не индексируется</span>
+      </section>
+
+      <!-- ======================= ВКЛАДКИ ======================= -->
+      <div class="tabs" role="tablist" aria-label="Выбор ребёнка">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="evgenia">Евгения (Женя)</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="ulyana">Ульяна</button>
+      </div>
+
+      <!-- ======================= ЕВГЕНИЯ ======================= -->
+      <div class="panel is-active" id="evgenia" role="tabpanel">
+        <div class="week-grid">
+
+          <article class="day" data-day="1">
+            <header class="day__head">
+              <h3>Понедельник</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">8:30–9:15</span><span class="lesson__name">Разговоры о важном</span></li>
+              <li class="lesson"><span class="lesson__time">9:35–10:20</span><span class="lesson__name">Бассейн</span></li>
+              <li class="lesson"><span class="lesson__time">10:40–11:25</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">11:40–12:25</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">12:45–13:30</span><span class="lesson__name">Окружающий мир</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:40</span>
+              <span class="chip chip--vda">15:30–16:15 · Подвижные игры</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="2">
+            <header class="day__head">
+              <h3>Вторник</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">8:30–9:15</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">9:35–10:20</span><span class="lesson__name">Физкультура</span></li>
+              <li class="lesson"><span class="lesson__time">10:40–11:25</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">11:40–12:25</span><span class="lesson__name">Английский язык</span></li>
+              <li class="lesson"><span class="lesson__time">12:45–13:30</span><span class="lesson__name">Литературное чтение</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:40</span>
+              <span class="chip chip--vda">14:30–15:10 · Занятательный русский язык</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="3">
+            <header class="day__head">
+              <h3>Среда</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">8:30–9:15</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">9:35–10:20</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">10:40–11:25</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">11:40–12:25</span><span class="lesson__name">ИЗО</span></li>
+              <li class="lesson"><span class="lesson__time">12:45–13:30</span><span class="lesson__name">Музыка</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:40</span>
+              <span class="chip chip--vda">14:30–15:10 · Функциональная грамотность</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="4">
+            <header class="day__head">
+              <h3>Четверг</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">8:30–9:15</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">9:35–10:20</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">10:40–11:25</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">11:40–12:25</span><span class="lesson__name">Окружающий мир</span></li>
+              <li class="lesson"><span class="lesson__time">12:45–13:30</span><span class="lesson__name">Труд</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:40</span>
+              <span class="chip chip--vda">14:30–15:10 · Орлята России</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="5">
+            <header class="day__head">
+              <h3>Пятница</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">8:30–9:15</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">9:35–10:20</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">10:40–11:25</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">11:40–12:25</span><span class="lesson__name">Английский язык</span></li>
+              <li class="lesson lesson--empty"><span class="lesson__time">12:45–13:30</span><span class="lesson__name">нет урока</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:00</span>
+              <span class="chip chip--vda">13:30–14:10 · Занятательная математика</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ======================= УЛЬЯНА ======================= -->
+      <div class="panel" id="ulyana" role="tabpanel">
+        <div class="week-grid">
+
+          <article class="day" data-day="1">
+            <header class="day__head">
+              <h3>Понедельник</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">1.</span><span class="lesson__name">Разговоры о важном<span class="lesson__note">— ВДА</span></span></li>
+              <li class="lesson"><span class="lesson__time">2.</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">3.</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">4.</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">5.</span><span class="lesson__name">Труд</span></li>
+              <li class="lesson"><span class="lesson__time">6.</span><span class="lesson__name">Бассейн</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед — время не указано</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="2">
+            <header class="day__head">
+              <h3>Вторник</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">1.</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">2.</span><span class="lesson__name">Музыка</span></li>
+              <li class="lesson"><span class="lesson__time">3.</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">4.</span><span class="lesson__name">Математика</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 12:30–13:30</span>
+              <span class="chip chip--vda">13:30–14:10 · Занятательный русский язык</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="3">
+            <header class="day__head">
+              <h3>Среда</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">1.</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">2.</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">3.</span><span class="lesson__name">Английский язык</span></li>
+              <li class="lesson"><span class="lesson__time">4.</span><span class="lesson__name">Окружающий мир</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 12:30–13:30</span>
+              <span class="chip chip--vda">13:30–14:10 · Функциональная грамотность</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="4">
+            <header class="day__head">
+              <h3>Четверг</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">1.</span><span class="lesson__name">Физкультура</span></li>
+              <li class="lesson"><span class="lesson__time">2.</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">3.</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">4.</span><span class="lesson__name">ОРКСЭ</span></li>
+              <li class="lesson"><span class="lesson__time">5.</span><span class="lesson__name">ИЗО</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:30–14:30</span>
+              <span class="chip chip--vda">14:30–15:10 · Орлята России</span>
+            </div>
+          </article>
+
+          <article class="day" data-day="5">
+            <header class="day__head">
+              <h3>Пятница</h3>
+              <span class="day__today" hidden>Сегодня</span>
+            </header>
+            <ol class="lessons">
+              <li class="lesson"><span class="lesson__time">1.</span><span class="lesson__name">Литературное чтение</span></li>
+              <li class="lesson"><span class="lesson__time">2.</span><span class="lesson__name">Русский язык</span></li>
+              <li class="lesson"><span class="lesson__time">3.</span><span class="lesson__name">Математика</span></li>
+              <li class="lesson"><span class="lesson__time">4.</span><span class="lesson__name">Окружающий мир</span></li>
+              <li class="lesson"><span class="lesson__time">5.</span><span class="lesson__name">Английский язык</span></li>
+            </ol>
+            <div class="day__chips">
+              <span class="chip chip--lunch">Обед 13:30–14:30</span>
+              <span class="chip chip--vda">14:30–15:10 · Занятательная математика</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ======================= ДОП. ЗАНЯТИЯ ======================= -->
+      <section class="extras">
+        <h2>Дополнительные занятия</h2>
+        <p>Вне школьного расписания — у обеих или у кого-то одной.</p>
+
+        <div class="extras__grid">
+          <article class="extra extra--both">
+            <span class="extra__icon" aria-hidden="true">🏊</span>
+            <h3 class="extra__title">Бассейн</h3>
+            <p class="extra__meta">
+              <strong>Понедельник, 16:00–17:00</strong><br>
+              В школе
+            </p>
+            <span class="extra__who">Обеим вместе</span>
+            <p class="extra__warn">⚠️ У Евгении Подвижные игры до 16:15 — пересечение 15 минут</p>
+          </article>
+
+          <article class="extra extra--evgenia">
+            <span class="extra__icon" aria-hidden="true">🏊</span>
+            <h3 class="extra__title">Бассейн</h3>
+            <p class="extra__meta">
+              <strong>Среда, 16:00–17:00</strong><br>
+              Дополнительное занятие
+            </p>
+            <span class="extra__who">Евгения</span>
+          </article>
+
+          <article class="extra extra--both">
+            <span class="extra__icon" aria-hidden="true">🥋</span>
+            <h3 class="extra__title">Тхэквондо</h3>
+            <p class="extra__meta">
+              <strong>Вторник, 16:00</strong>
+            </p>
+            <span class="extra__who">Обеим</span>
+          </article>
+
+          <article class="extra extra--ulyana">
+            <span class="extra__icon" aria-hidden="true">🎨</span>
+            <h3 class="extra__title">Рисование</h3>
+            <p class="extra__meta">
+              <strong>Среда, 16:30</strong>
+            </p>
+            <span class="extra__who">Ульяна</span>
+          </article>
+        </div>
+      </section>
+
+      <footer class="schedule-footer">
+        <p>© <span id="year">2026</span> Cost_M · Расписание занятий</p>
+        <a href="/">На основной сайт →</a>
+      </footer>
+    </main>
+
+    <script type="module" src="/js/schedule.js"></script>
+  </body>
+</html>
