@@ -34,7 +34,7 @@ try {
   /* приватный режим — не страшно */
 }
 
-/* ---------- Подсветка «Сегодня» ---------- */
+/* ---------- Подсветка «Сегодня» и открытие от текущего дня ---------- */
 const today = new Date().getDay(); // 0 = воскресенье
 document.querySelectorAll('.day').forEach((day) => {
   if (Number(day.dataset.day) === today) {
@@ -42,6 +42,26 @@ document.querySelectorAll('.day').forEach((day) => {
     const badge = day.querySelector('.day__today');
     if (badge) badge.hidden = false;
   }
+});
+
+// Прокручиваем страницу к карточке текущего дня (в активной вкладке)
+const scrollToToday = () => {
+  const activePanel = document.querySelector('.panel.is-active');
+  const todayCard = activePanel && activePanel.querySelector('.day.is-today');
+  if (todayCard) {
+    todayCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
+
+if (document.readyState === 'loading') {
+  window.addEventListener('DOMContentLoaded', () => requestAnimationFrame(scrollToToday));
+} else {
+  requestAnimationFrame(scrollToToday);
+}
+
+// При переключении вкладки тоже открываем от текущего дня
+tabs.forEach((tab) => {
+  tab.addEventListener('click', () => requestAnimationFrame(scrollToToday));
 });
 
 /* ---------- Год в подвале ---------- */

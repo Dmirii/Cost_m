@@ -62,6 +62,8 @@
 
 .tab {
   display: inline-flex;
+  width: 100%;
+  justify-content: center;
   align-items: center;
   gap: 10px;
   padding: 12px 22px;
@@ -112,15 +114,16 @@
   }
 }
 
-/* ---------- Сетка недели ---------- */
+/* ---------- Сетка недели (mobile-first) ---------- */
 .week-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: 1fr;
   gap: 16px;
   align-items: start;
 }
 
 .day {
+  scroll-margin-top: 88px;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -249,7 +252,7 @@
 
 .extras__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1fr;
   gap: 16px;
 }
 
@@ -344,10 +347,10 @@
   }
 }
 
-/* ---------- Адаптивность ---------- */
-@media (max-width: 1080px) {
-  .week-grid {
-    grid-template-columns: repeat(3, 1fr);
+/* ---------- Адаптивность (mobile-first: от мобильных к десктопу) ---------- */
+@media (min-width: 560px) {
+  .tab {
+    width: auto;
   }
 
   .extras__grid {
@@ -355,19 +358,24 @@
   }
 }
 
-@media (max-width: 720px) {
+@media (min-width: 640px) {
   .week-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 520px) {
-  .extras__grid {
-    grid-template-columns: 1fr;
+@media (min-width: 900px) {
+  .week-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1120px) {
+  .week-grid {
+    grid-template-columns: repeat(5, 1fr);
   }
 
-  .tab {
-    width: 100%;
-    justify-content: center;
+  .extras__grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
