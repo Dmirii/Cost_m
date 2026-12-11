@@ -8,10 +8,10 @@
     <meta name="description" content="Расписание уроков и занятий">
     <meta name="theme-color" content="#14304A">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <script type="module" crossorigin src="/assets/raspisanie-BB6pmMcl.js"></script>
+    <script type="module" crossorigin src="/assets/raspisanie-BH9FeA9A.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/manrope-CokHAgVC.js">
     <link rel="stylesheet" crossorigin href="/assets/manrope-Cl9UUFLD.css">
-    <link rel="stylesheet" crossorigin href="/assets/raspisanie-DbIJ0P0e.css">
+    <link rel="stylesheet" crossorigin href="/assets/raspisanie-CE673mHg.css">
   </head>
   <body>
     <header class="page-head">
@@ -36,10 +36,19 @@
         <span class="privacy-note">🔒 Частная страница · не индексируется</span>
       </section>
 
-      <!-- ======================= ВКЛАДКИ ======================= -->
-      <div class="tabs" role="tablist" aria-label="Выбор ребёнка">
-        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="evgenia">Евгения (Женя)</button>
-        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="ulyana">Ульяна</button>
+      <!-- ======================= ПАНЕЛЬ УПРАВЛЕНИЯ ======================= -->
+      <div class="controls">
+        <div class="tabs" role="tablist" aria-label="Выбор ребёнка">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="evgenia">Евгения (Женя)</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="ulyana">Ульяна</button>
+        </div>
+        <div class="day-pills" role="tablist" aria-label="Выбор дня недели">
+          <button class="day-pill" type="button" role="tab" aria-selected="false" data-day="1">Пн</button>
+          <button class="day-pill" type="button" role="tab" aria-selected="false" data-day="2">Вт</button>
+          <button class="day-pill" type="button" role="tab" aria-selected="false" data-day="3">Ср</button>
+          <button class="day-pill" type="button" role="tab" aria-selected="false" data-day="4">Чт</button>
+          <button class="day-pill" type="button" role="tab" aria-selected="false" data-day="5">Пт</button>
+        </div>
       </div>
 
       <!-- ======================= ЕВГЕНИЯ ======================= -->
@@ -236,20 +245,21 @@
 
       <!-- ======================= ДОП. ЗАНЯТИЯ ======================= -->
       <section class="extras">
-        <h2>Дополнительные занятия</h2>
+        <h2>Дополнительные занятия<span class="extras__day"></span></h2>
         <p>Вне школьного расписания: у обеих девочек или только у одной.</p>
+        <p class="extras__empty" hidden>В этот день дополнительных занятий нет.</p>
 
         <div class="extras__grid">
           <article class="extra extra--both">
             <span class="extra__icon" aria-hidden="true">🏊</span>
             <h3 class="extra__title">Бассейн</h3>
             <ul class="extra__sessions">
-              <li>
+              <li data-day="1" data-who="both">
                 <strong>Понедельник, 16:00–17:00</strong>
                 <span class="extra__who">У обеих</span>
                 <p class="extra__meta">В школе, вместе</p>
               </li>
-              <li>
+              <li data-day="3" data-who="evgenia">
                 <strong>Среда, 16:00–17:00</strong>
                 <span class="extra__who">У Евгении</span>
               </li>
@@ -260,11 +270,11 @@
             <span class="extra__icon" aria-hidden="true">🥋</span>
             <h3 class="extra__title">Тхэквондо</h3>
             <ul class="extra__sessions">
-              <li>
+              <li data-day="2" data-who="both">
                 <strong>Вторник, 16:00</strong>
                 <span class="extra__who">У обеих</span>
               </li>
-              <li>
+              <li data-day="5" data-who="both">
                 <strong>Пятница, 16:30</strong>
                 <span class="extra__who">У обеих</span>
               </li>
@@ -275,11 +285,11 @@
             <span class="extra__icon" aria-hidden="true">🎨</span>
             <h3 class="extra__title">Рисование</h3>
             <ul class="extra__sessions">
-              <li>
+              <li data-day="3" data-who="ulyana">
                 <strong>Среда, 16:30</strong>
                 <span class="extra__who">У Ульяны</span>
               </li>
-              <li>
+              <li data-day="4" data-who="both">
                 <strong>Четверг, 16:30</strong>
                 <span class="extra__who">У обеих</span>
               </li>
