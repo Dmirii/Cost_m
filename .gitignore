@@ -4,3 +4,4 @@ dist/
 *.local
 .vite/
 photos/
+image-search/
